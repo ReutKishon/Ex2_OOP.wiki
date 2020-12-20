@@ -1,7 +1,8 @@
 Edge class represents an edge from one node to another.
+
 The class implements the edge_data interface.
 
-Edge class fields:
+## Edge class fields:
  src -  key of the source node.
 
  dest - key of the destination node.
@@ -12,7 +13,7 @@ Edge class fields:
 
  tag -  for algorithms implementation.
 
-Edge class methods :
+## Edge class methods :
 
 getSrc() - returns the key of source node.
 
