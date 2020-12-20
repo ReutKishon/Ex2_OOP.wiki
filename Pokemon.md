@@ -1,4 +1,4 @@
-This class represents the pokemon that the robot is supposed to collect during the game.
+This class represents the pokemon that the agent is supposed to collect during the game.
 
 note: each pokemon has different score
 
