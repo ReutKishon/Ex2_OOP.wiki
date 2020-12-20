@@ -8,7 +8,7 @@ The problem of finding a path between two nodes in a graph such that the sum of 
 # What is strongly connected problem?
 A graph is said to be strongly connected or diconnected if every node is reachable from every other node.
 
-For more information about our data stracture, you can click the links below:
+# For more information about our data stracture, you can click the links below:
 
 for Dijkstra - https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
 
