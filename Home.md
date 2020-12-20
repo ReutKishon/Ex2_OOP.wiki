@@ -1,6 +1,6 @@
 Welcome to the Ex2_OOP wiki!
 
-# :About the game:
+# About the game:
 This project deals with developing logic for a game where a group of agents needs to perform movement on directed graph. The agents will be required to collect as much pokemons as possible in a limited time. We have 23 different levels in the game.
 
 ## Game rules:
