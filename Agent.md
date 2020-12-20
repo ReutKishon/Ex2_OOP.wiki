@@ -6,7 +6,7 @@ There is a limited time for the agents to get as many points as possible in the 
 
 We are positioning the agents wisely on the graph close as possible to the pokemons - for high-score.
 
-There are 3 constructors for Robot class:
+Constructors for Agent class:
 
     public Agent(String s)  - our constructor gets Json string that contains the agent's info.
     In this method we extract the info to the corresponding fields.
