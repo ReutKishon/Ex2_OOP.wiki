@@ -11,4 +11,4 @@ This project deals with developing logic for a game where a group of agents need
 3. Determine in each step the agent's next step to one of his neighbors.
 
 
-
+![](![WhatsApp Image 2020-12-21 at 20 55 14](https://user-images.githubusercontent.com/57151614/102812305-7713a700-43cf-11eb-9ba1-167d7f8422ad.jpeg))
